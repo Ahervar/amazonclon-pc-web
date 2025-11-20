@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="amazon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>amazon web project</title>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <!-- logo section -->
+
+            <div id="nav-logo" class="border">
+              <img src="amazon_logo.png" alt="Amazon Logo" class="nav-logo">                 
+            </div>
+            <!-- country section -->
+
+            <div id="nav-country" class="border">
+                <label id="country">Deliver to</label>
+                <br>
+                <i class="fa-solid fa-location-dot"></i>               
+                <select  name="country" class="country-dropdown">
+                    <option value="india">India</option>
+                    <option value="usa">United States</option>
+                    <option value="uk">United Kingdom</option>
+                    <option value="canada">Canada</option>
+                    <option value="australia">Australia</option>
+                    <option value="germany">Germany</option>
+                    <option value="france">France</option>
+                    <option value="japan">Japan</option>
+                    <option value="brazil">Brazil</option>
+                    <option value="china">China</option>
+                </select>
+            </div>
+            <!-- navbar search-bar -->
+
+            <div id="nav_search-bar"  >
+                <select id="search-select">
+                    <option>all</option>
+                </select>
+                <input type="text" placeholder="search amazon" id="search-bar" >
+                <div id="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+           <!-- navbar language slecter -->
+
+            <div id="nav-language" class="border">
+                <i class="fa-solid fa-language"></i>
+                <select name="" id="language-selecter">
+                    <option>En</option>
+                </select>
+            </div>
+             <!-- navbar sign in box -->
+
+            <div id="nav-sign-in" class="border">
+                <p id="sign-in-text"><span>Hello,sign in</span></p>
+                <select id="sign-in-selecter">
+                    <option  >Accounts & Lists</option>
+                </select>
+            </div>
+            <div id="nav-return-orderbox" class="border">
+                <p id="return"><span>Return</span> </p>
+                <p id="order">& Order</p>
+            </div>
+            <!-- navbar cart -->
+
+            <div id="nav-cart" class="border">
+                <i class="fa fa-cart-shopping" id="cart-icon"></i>
+                <p>cart</p>
+            </div>
+        </div>
+        <!-- panel under navbar -->
+
+        <div id="panel">
+            <div id="panel-all-menu" class="border">
+                <i class="fa-solid fa-bars" id="menu"></i>
+                <p id="all"><span>All</span></p>
+            </div>
+            <div id="panel-otherbox">
+                <p class="border"><span>Today's Deals</span></p>
+                <p class="border"><span>Customer Service</span></p>
+                <p class="border"><span>Register</span></p>
+                <p class="border"><span>Gift Cards</span></p>
+                <p class="border"><span>sell</span></p>
+            </div> 
+        </div>
+    </header>
+
+    <!-- hero section -->
+
+    <div id="hero-section">
+        <div id="hero-text">
+            <P>You are on amazon.com You can also shop on Amazon India for millions of products with fast local delivery. <a id="click-here" href="https://www.amazon.in/?ref=aisgw_intl_stripe_in">Click here to go to amazon.in</a></P>
+        </div>
+        <div id="image1"></div>
+        <div id="image2"></div>
+        <div id="image3"></div>
+        <div id="image4"></div>
+    </div>
+
+    <!-- main part of website -->
+
+     <div class="container">
+        <div id="box1"  class="cont">
+            <div class="box-heading"><h2>Gaming accessories</h2></div>  
+            <div  class="box-block">
+                <div>
+                    <img src="Fuji_Quad_Headset.jpg">
+                    <p>Headset</p>
+    
+                </div>
+                <div>
+                    <img src="Fuji_Quad_Keyboard.jpg">
+                    <p>keyboard</p>
+                </div>
+            </div>
+            <div class="box-block">
+                <div>
+                    <img src="Fuji_Quad_Mouse.jpg">
+                    <p>Mouse</p>
+                </div>
+                <div>
+                    <img src="Fuji_Quad_Chair.jpg">
+                    <p>Chair</p>
+                </div>
+            </div>
+            
+        </div>
+        <div id="box2" class="cont">
+            <h2>Small gifts under $20</h2>
+            <div class="box-image">
+                <img src="Fuji_Desktop_Single_image_amzn.jpg">
+                <p>Shop now</p>
+            </div>
+        </div>
+        <div id="box3" class="cont">
+            <h2>Beauty steals under $25</h2>
+            <div class="box-image">
+                <img src="Fuji_Desktop_Single_image.jpg">
+                <p>Shop now</p>
+            </div>
+        </div>
+        <div id="box4" class="cont">
+            <div class="box-heading"><h2>Shop for your home essentials</h2></div>  
+            <div  class="box-block">
+                <div>
+                    <img src="CleaningTool.jpg">
+                    <p>Cleaning Tools</p>
+    
+                </div>
+                <div>
+                    <img src="HomeStorage.jpg">
+                    <p>Home Storage</p>
+                </div>
+            </div>
+            <div class="box-block">
+                <div>
+                    <img src="HomeDecor.jpg">
+                    <p>Home Decor</p>
+                </div>
+                <div>
+                    <img src="Bedding.jpg">
+                    <p>Bedding</p>
+                </div>
+            </div>    
+
+        </div>
+     </div>
+
+     <!-- second container  -->
+      
+    
+     <div class="container">
+        <div id="box1"  class="cont">
+            <div class="box-heading"><h2>Shop Deals in Fashion</h2></div>  
+            <div  class="box-block">
+                <div>
+                    <img src="cloth1.jpg">
+                    <p>Jeans under $50</p>
+    
+                </div>
+                <div>
+                    <img src="cloth2.jpg">
+                    <p>Tops under $25</p>
+                </div>
+            </div>
+            <div class="box-block">
+                <div>
+                    <img src="cloth3.jpg">
+                    <p>Dresses under $30</p>
+                </div>
+                <div>
+                    <img src="shoes.jpg">
+                    <p>Shoes under $50</p>
+                </div>
+            </div>
+            
+        </div>
+        <div id="box2" class="cont">
+            <h2>Get your game on</h2>
+            <div class="box-image">
+                <img src="Fuji_Gaming_store_Dashboard.jpg">
+                <p><a>Shop now</a></p>
+            </div>
+        </div>
+        <div id="box3" class="cont">
+            <h2>Beauty steals under $25</h2>
+            <div class="box-image">
+                <img src="Fuji_Desktop_gift_image.jpg">
+                <p>Shop now</p>
+            </div>
+        </div>
+        <div id="box4" class="cont">
+            <div class="box-heading"><h2>Most-loved travel essentials</h2></div>  
+            <div  class="box-block">
+                <div>
+                    <img src="Backpack.jpg">
+                    <p>Backpacks</p>
+    
+                </div>
+                <div>
+                    <img src="TravelBag.jpg">
+                    <p>traveling bags</p>
+                </div>
+            </div>
+            <div class="box-block">
+                <div>
+                    <img src="Accessories.jpg">
+                    <p>accessories</p>
+                </div>
+                <div>
+                    <img src="Handbags.jpg">
+                    <p>hand bags</p>
+                </div>
+            </div>    
+
+        </div>
+     </div>
+     <!-- footer code -->
+
+     <footer id="footer">
+        <div class="panel">
+            <h5>Back to top</h5>
+        </div>
+        <div class="panel2">
+            <div id="abt-us">
+                <h3>Get to Know Us</h3>
+                <ul>
+                    <a>Careers</a>
+                    <a>Blogs</a>
+                    <a>About Amazon</a>
+                    <a>Investor Relations</a>
+                    <a>Amazon Devices</a>
+                    <a>Amazon Science</a>
+                </ul>
+            </div>
+            <div id="moneywth-us">
+                <h3>Make Money with Us</h3>
+                <ul>
+                    <a>Sell products on Amazon</a>
+                    <a>Sell on Amazon Business</a>
+                    <a>Sell apps on Amazon</a>
+                    <a>Investor Relations</a>
+                    <a>Become an Affiliate</a>
+                    <a>Advertise Your Products</a>
+                    <a>Self-Publish with Us</a>
+                    <a>Host an Amazon Hub</a>
+                    <a>See More Make Money with Us</a>
+                </ul>
+            </div>
+            <div id="payment-prodct">
+                <h3>Amazon Payment Products</h3>
+                <ul>
+                    <a>Amazon Business Card</a>
+                    <a>Shop with Points</a>
+                    <a>Reload Your Balance</a>
+                    <a>Amazon Currency Converter</a>
+                </ul>
+            </div>
+            <div id="help-u">
+                <h3>Let Us Help You</h3>
+                <ul>
+                    <a>Amazon and COVID-19</a>
+                    <a>Your Account</a>
+                    <a>Your Orders</a>
+                    <a>Shipping Rates & Policies</a>
+                    <a>Returns & Replacements</a>
+                    <a>Manage Your Content and Devices</a>
+                    <a>Help</a>
+                </ul>
+            </div>
+        </div>
+        <div class="panel3">
+            <img id="imagelogo" src="amazon_logo.png">
+        </div>
+        <div class="panel4">
+            <div class="pages">
+                <a>Condision of Use</a>
+                <a>Privacy notice</a>
+                <a>Consumer Health Data Privacy Disclosure</a>
+                <a>Your Ads Privacy Choise</a>
+            </div>
+            <div class="copyright">© 1996-2024, Amazon.com, Inc. or its affiliates</div>
+        </div>
+     </footer>
+   
+
+
+    
+</body>
+</html>
